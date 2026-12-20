@@ -1,0 +1,4 @@
+interface:
+  display_name: "Make Knowledge Cards"
+  short_description: "Turn an article into 5-8 focused knowledge cards"
+  default_prompt: "Use this skill when the user pastes an article or points to a local .md/.txt file and wants it turned into 5-8 knowledge cards, each with one core point, a short explanation, and an example or self-test question."
